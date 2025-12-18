@@ -32,6 +32,10 @@ app.get('/health', (req, res) => {
   res.json({ status: 'ok', mode: DEMO_MODE ? 'demo' : 'production', timestamp: new Date().toISOString() });
 });
 
+// WhatsApp Bot Routes (always available)
+const whatsappRoutes = require('./routes/whatsapp');
+app.use('/whatsapp', whatsappRoutes);
+
 if (DEMO_MODE) {
   // Demo mode - use in-memory routes (no database needed)
   console.log('🎮 Running in DEMO MODE - no database required');
