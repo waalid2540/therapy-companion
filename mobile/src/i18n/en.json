@@ -1,0 +1,135 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Try again",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "continue": "Continue",
+    "back": "Back",
+    "done": "Done",
+    "skip": "Skip"
+  },
+  "auth": {
+    "login": "Log In",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "name": "Your Name",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "loginError": "Invalid email or password",
+    "signupError": "Could not create account",
+    "logout": "Log Out"
+  },
+  "onboarding": {
+    "welcome": "Welcome to Therapy Companion",
+    "subtitle": "Your personal mental wellness journey",
+    "step1Title": "Track Your Mood",
+    "step1Desc": "Log how you're feeling daily and discover patterns in your emotional wellbeing",
+    "step2Title": "AI Support",
+    "step2Desc": "Chat with an empathetic AI companion trained in supportive counseling techniques",
+    "step3Title": "Build Healthy Habits",
+    "step3Desc": "Practice breathing exercises, journaling, and mindfulness to strengthen your mental health",
+    "getStarted": "Get Started"
+  },
+  "home": {
+    "greeting": "Hello, {{name}}",
+    "greetingDefault": "Hello there",
+    "howAreYou": "How are you feeling today?",
+    "quickActions": "Quick Actions",
+    "recentMoods": "Recent Moods",
+    "streak": "{{count}} day streak",
+    "noStreak": "Start your streak today!"
+  },
+  "mood": {
+    "title": "Mood Tracker",
+    "logMood": "Log Mood",
+    "howFeeling": "How are you feeling?",
+    "addNote": "Add a note (optional)",
+    "factors": "What's affecting your mood?",
+    "save": "Save Mood",
+    "saved": "Mood logged!",
+    "history": "Mood History",
+    "stats": "Statistics",
+    "insights": "Insights",
+    "moods": {
+      "1": "Very Bad",
+      "2": "Bad",
+      "3": "Okay",
+      "4": "Good",
+      "5": "Great"
+    },
+    "factorOptions": {
+      "work": "Work",
+      "sleep": "Sleep",
+      "exercise": "Exercise",
+      "family": "Family",
+      "health": "Health",
+      "social": "Social",
+      "weather": "Weather",
+      "stress": "Stress"
+    }
+  },
+  "chat": {
+    "title": "AI Companion",
+    "newChat": "New Chat",
+    "placeholder": "Type your message...",
+    "send": "Send",
+    "thinking": "Thinking...",
+    "limitReached": "Daily limit reached",
+    "limitMessage": "Free users can send 5 messages per day. Upgrade to premium for unlimited access.",
+    "upgrade": "Upgrade to Premium",
+    "disclaimer": "This AI companion is not a replacement for professional mental health support."
+  },
+  "journal": {
+    "title": "Journal",
+    "newEntry": "New Entry",
+    "writeHere": "Write your thoughts here...",
+    "prompt": "Writing Prompt",
+    "getPrompt": "Get a prompt",
+    "saved": "Entry saved!",
+    "entries": "Your Entries",
+    "noEntries": "No entries yet. Start journaling today!"
+  },
+  "exercises": {
+    "title": "Exercises",
+    "breathing": "Breathing",
+    "grounding": "Grounding",
+    "cbt": "CBT Tools",
+    "start": "Start",
+    "complete": "Complete!",
+    "breatheIn": "Breathe In",
+    "hold": "Hold",
+    "breatheOut": "Breathe Out",
+    "locked": "Premium Only"
+  },
+  "settings": {
+    "title": "Settings",
+    "profile": "Profile",
+    "language": "Language",
+    "notifications": "Notifications",
+    "subscription": "Subscription",
+    "premium": "Premium",
+    "free": "Free Plan",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "deleteAccount": "Delete Account",
+    "version": "Version"
+  },
+  "premium": {
+    "title": "Go Premium",
+    "subtitle": "Unlock your full potential",
+    "feature1": "Unlimited AI conversations",
+    "feature2": "Unlimited journal entries",
+    "feature3": "All breathing & grounding exercises",
+    "feature4": "Advanced mood insights",
+    "feature5": "Priority support",
+    "price": "$9.99/month",
+    "subscribe": "Subscribe Now",
+    "restore": "Restore Purchase"
+  }
+}

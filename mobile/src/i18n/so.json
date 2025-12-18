@@ -1,0 +1,135 @@
+{
+  "common": {
+    "loading": "Waa la soo rarayaa...",
+    "error": "Wax qalad ah ayaa dhacay",
+    "retry": "Isku day mar kale",
+    "save": "Kaydi",
+    "cancel": "Ka noqo",
+    "delete": "Tirtir",
+    "continue": "Sii wad",
+    "back": "Dib",
+    "done": "Dhammaad",
+    "skip": "Ka bood"
+  },
+  "auth": {
+    "login": "Gal",
+    "signup": "Is diiwaan geli",
+    "email": "Iimaylka",
+    "password": "Furaha sirta ah",
+    "confirmPassword": "Xaqiiji furaha sirta ah",
+    "name": "Magacaaga",
+    "forgotPassword": "Ma illowday furaha sirta ah?",
+    "noAccount": "Ma lihid akoon?",
+    "hasAccount": "Horay ma u samaysatay akoon?",
+    "loginError": "Iimaylka ama furaha sirta ah waa khalad",
+    "signupError": "Akoonta lama abuuri karin",
+    "logout": "Ka bax"
+  },
+  "onboarding": {
+    "welcome": "Ku soo dhawoow Saaxiibka Daaweynta",
+    "subtitle": "Safarka caafimaadka maskaxdaada",
+    "step1Title": "Raadraac Dareenkaaga",
+    "step1Desc": "Qor sida aad dareemayso maalin kasta oo ogaaw qaababka caafimaadka dareenkaaga",
+    "step2Title": "Taageero AI",
+    "step2Desc": "La sheekeyso saaxiib AI oo naxariis leh oo ku tababaran farsamooyinka latalinta",
+    "step3Title": "Dhis Caadooyinka Caafimaadka",
+    "step3Desc": "Ku dhaqan jimicsiga neefsashada, qoraalka, iyo feejignaanta",
+    "getStarted": "Bilow"
+  },
+  "home": {
+    "greeting": "Salaan, {{name}}",
+    "greetingDefault": "Salaan",
+    "howAreYou": "Sidee ayaad maanta dareemaysaa?",
+    "quickActions": "Ficilo Degdeg ah",
+    "recentMoods": "Dareenka Dhowaan",
+    "streak": "{{count}} maalin isku xigxig ah",
+    "noStreak": "Maanta bilow!"
+  },
+  "mood": {
+    "title": "Raadraaca Dareenka",
+    "logMood": "Qor Dareenka",
+    "howFeeling": "Sidee ayaad dareemaysaa?",
+    "addNote": "Qorniin ku dar (ikhtiyaari)",
+    "factors": "Maxaa saamaynaya dareenkaaga?",
+    "save": "Kaydi Dareenka",
+    "saved": "Dareenka waa la qoray!",
+    "history": "Taariikhda Dareenka",
+    "stats": "Tirakoobka",
+    "insights": "Aragtiyo",
+    "moods": {
+      "1": "Aad u xun",
+      "2": "Xun",
+      "3": "Caadi",
+      "4": "Wanaagsan",
+      "5": "Aad u fiican"
+    },
+    "factorOptions": {
+      "work": "Shaqo",
+      "sleep": "Hurdo",
+      "exercise": "Jimicsi",
+      "family": "Qoys",
+      "health": "Caafimaad",
+      "social": "Bulshada",
+      "weather": "Cimilada",
+      "stress": "Walbahaarka"
+    }
+  },
+  "chat": {
+    "title": "Saaxiibka AI",
+    "newChat": "Sheeko Cusub",
+    "placeholder": "Qor fariintaada...",
+    "send": "Dir",
+    "thinking": "Waa ka fikiraya...",
+    "limitReached": "Xadka maalinlaha ah waa la gaaray",
+    "limitMessage": "Isticmaalayaasha bilaashka ah waxay diri karaan 5 fariin maalintiiba. U beddel premium si aad u hesho xad la'aan.",
+    "upgrade": "U beddel Premium",
+    "disclaimer": "Saaxiibkan AI ma beddeli karo taageerada xirfadlaha caafimaadka maskaxda."
+  },
+  "journal": {
+    "title": "Buug-gacmeedka",
+    "newEntry": "Qoraal Cusub",
+    "writeHere": "Halkan ku qor fikradahaaga...",
+    "prompt": "Su'aal Qoraal",
+    "getPrompt": "Hel su'aal",
+    "saved": "Qoraalka waa la kaydiyay!",
+    "entries": "Qoraalladaada",
+    "noEntries": "Wali qoraal ma jiro. Maanta bilow!"
+  },
+  "exercises": {
+    "title": "Jimicsiyada",
+    "breathing": "Neefsashada",
+    "grounding": "Saldhigga",
+    "cbt": "Aaladaha CBT",
+    "start": "Bilow",
+    "complete": "Dhammaad!",
+    "breatheIn": "Neefso",
+    "hold": "Hay",
+    "breatheOut": "Ka neefso",
+    "locked": "Premium Kaliya"
+  },
+  "settings": {
+    "title": "Goobaha",
+    "profile": "Astaamaha",
+    "language": "Luqadda",
+    "notifications": "Ogeysiisyada",
+    "subscription": "Rukhsadda",
+    "premium": "Premium",
+    "free": "Bilaash",
+    "privacy": "Siyaasadda Khaaska",
+    "terms": "Shuruudaha Adeegga",
+    "deleteAccount": "Tirtir Akoonta",
+    "version": "Nooca"
+  },
+  "premium": {
+    "title": "Premium",
+    "subtitle": "Fur awoodaada dhammaystiran",
+    "feature1": "Sheekeysi AI oo xad la'aan ah",
+    "feature2": "Qoraallo buug-gacmeed oo xad la'aan ah",
+    "feature3": "Dhammaan jimicsiyada neefsashada & saldhigga",
+    "feature4": "Aragtiyo dareen oo horumarsan",
+    "feature5": "Taageero mudnaanta leh",
+    "price": "$9.99/bishii",
+    "subscribe": "Iska diiwaan geli hadda",
+    "restore": "Soo celi iibsiga"
+  }
+}
